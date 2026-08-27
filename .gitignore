@@ -1,0 +1,7 @@
+# Godot 4+ specific ignores
+.godot/
+export_presets.cfg
+
+# Editor/OS junk
+.DS_Store
+Thumbs.db
